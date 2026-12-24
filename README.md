@@ -2,6 +2,8 @@
 
 Biomedical engineer from the University of Girona. I like databases, and I like them more when they help somebody in a hospital.
 
+**Now:** Data Management Engineer Trainee at **Almirall**, in the Artificial Intelligence and Data Engineering group of R&D Data Science. I work with data models and pipelines for laboratory data. At the same time I'm doing a course in Big Data and Machine Learning (Escuela de Empresa, 10 ECTS).
+
 **[Visit my website →](https://iauladell.github.io)**
 
 ### Start here
